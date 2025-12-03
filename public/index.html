@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Wire Monitor</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Wire Cut Monitor</h1>
+
+    <div id="statusCard" class="card safe">
+      <div id="statusIndicator" class="indicator"></div>
+      <div class="statusText">
+        <h2 id="statusTitle">Connecting...</h2>
+        <p id="statusMessage">Waiting for data</p>
+      </div>
+    </div>
+
+    <div class="details card">
+      <h3>Location</h3>
+      <p id="location">—</p>
+      <h3>Last update</h3>
+      <p id="timestamp">—</p>
+      <button id="manualSet">Set Manual Location</button>
+    </div>
+
+    <div class="footer">
+      <small>Realtime via WebSocket</small>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

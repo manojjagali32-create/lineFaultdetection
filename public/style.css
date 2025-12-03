@@ -1,0 +1,29 @@
+/* style.css - simple modern look */
+:root{
+  --bg:#f2f6fb;
+  --card:#fff;
+  --safe:#06b24f;
+  --danger:#e23d3d;
+  --muted:#666;
+}
+
+*{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+
+body{margin:0;background:var(--bg);display:flex;align-items:center;justify-content:center;height:100vh;padding:20px;}
+.container{width:100%;max-width:760px}
+h1{margin:0 0 12px 0;font-size:22px;text-align:center}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(20,30,60,0.06);margin-bottom:12px}
+#statusCard{display:flex;align-items:center;gap:16px}
+.indicator{width:80px;height:80px;border-radius:50%;background:var(--safe);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+.statusText h2{margin:0;font-size:20px}
+.statusText p{margin:6px 0 0 0;color:var(--muted)}
+
+.card.safe .indicator{background:var(--safe)}
+.card.safe #statusTitle{color:var(--safe)}
+.card.danger .indicator{background:var(--danger)}
+.card.danger #statusTitle{color:var(--danger)}
+
+.details h3{margin:0 0 6px 0;color:#111;font-size:14px}
+.details p{margin:0 0 12px 0;color:var(--muted)}
+.footer{text-align:center;color:var(--muted);font-size:12px}
+button{background:#0b6cff;color:white;padding:8px 12px;border-radius:8px;border:0;cursor:pointer}

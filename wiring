@@ -1,0 +1,26 @@
+           (Your LED wire path)
+5V Battery +  -------------------------(SENSE POINT)-----+
+                                                       |
+                                                       |---- 10kΩ ----+
+                                                       |               |
+                                                       |               +---- GPIO 34 (input)
+                                                       |               |
+                                                       |---- 1kΩ ------+
+                                                       |
+                                                      GND   (Common ESP + battery ground)
+
+
+
+FINAL WORKING WIRING (Corrected)
+You MUST connect the ESP32 GPIO to the top of the divider, not bottom.
+                              ESP32
+                                |
+                                |
+                                +---- Sense Pin (GPIO 34)
+                                |
+                     +----------+----------+
+                     |                     |
+                   10kΩ                  1kΩ
+                     |                     |
+                 5V Battery              GND
+                     +
